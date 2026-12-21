@@ -6,7 +6,7 @@ the final script argument if that port is in use.
 
 ```sh
 openssl version
-bash examples/tls13/compare-groups.sh
+bash tls13/compare-groups.sh
 ```
 
 The script generates one self-signed P-256 certificate for `localhost` and
@@ -44,7 +44,7 @@ the observed group and exits with an error if it differs from the intended one.
 ## Read the actual ClientHello and ServerHello
 
 ```sh
-bash examples/tls13/compare-groups.sh --trace
+bash tls13/compare-groups.sh --trace
 ```
 
 Trace mode uses Python 3 and OpenSSL's `-msg` output from the same connections
@@ -84,7 +84,7 @@ below are relative to the beginning of `key_exchange` and exclude the end.
 ## Derive the hybrid key outside the handshake
 
 ```sh
-python3 examples/tls13/derive-hybrid-key.py
+python3 tls13/derive-hybrid-key.py
 ```
 
 This lab uses OpenSSL 3.5 or later for the two key exchanges and Python 3's
@@ -117,7 +117,7 @@ above exercises that schedule through a real TLS connection.
 ## Measure both legs of a TLS-terminating proxy
 
 ```sh
-python3 examples/tls13/proxy-legs.py
+python3 tls13/proxy-legs.py
 ```
 
 This lab needs the `openssl` CLI and Python's `ssl` module built with
@@ -171,7 +171,7 @@ from the two connection summaries, each collected where TLS terminates.
 ## Verify both peers with a private CA
 
 ```sh
-python3 examples/tls13/proxy-legs.py --private-ca
+python3 tls13/proxy-legs.py --private-ca
 ```
 
 This mode starts with two ECDSA server certificates issued by one temporary

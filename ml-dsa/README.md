@@ -4,7 +4,7 @@ Run this lesson from the repository root with Bash and OpenSSL 3.5 or later.
 
 ```sh
 openssl version
-bash examples/ml-dsa/sign-and-verify.sh
+bash ml-dsa/sign-and-verify.sh
 ```
 
 The script generates an ML-DSA-44 key pair, signs a one-line manifest, and
@@ -56,7 +56,7 @@ changing the second `printf` format from `'%s\\n'` to `'%s'` and using
 ## Trace the signing loop
 
 ```sh
-python3 examples/ml-dsa/signing-loop.py
+python3 ml-dsa/signing-loop.py
 ```
 
 The Python example starts with one scalar coefficient, small parameters, and
@@ -139,7 +139,7 @@ SHAKE256 and a sparse polynomial challenge.
 ## Move from scalars to a polynomial ring
 
 ```sh
-python3 -B examples/ml-dsa/polynomial-ring.py
+python3 -B ml-dsa/polynomial-ring.py
 ```
 
 The script uses one element of `Z_41[x]/(x^4 + 1)`. A tuple lists the

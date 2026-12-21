@@ -12,7 +12,7 @@ post-quantum key establishment and digital signatures.
 | Lattice and polynomial arithmetic | [LLL basis reduction](LLL_algorithm/LLL_algorithm.ipynb) and the [number theoretic transform](NTT/number_theoretic_transform.ipynb) |
 | Lattice-based encryption | [NTRU](NTRU/), [Ring-LWE](ring-LWE/), and [Module-LWE](module-LWE/) |
 | Key encapsulation | [Kyber in Python](kyber-py/kyber-py.ipynb) |
-| Digital signatures | [ML-DSA signing and verification](ml-dsa/README.md) |
+| Digital signatures | [ML-DSA signing and verification](ml-dsa/README.md) and [Lamport one-time signatures](slh-dsa/lamport.ipynb) |
 | Secure transport | [TLS 1.3 handshake and proxy labs](tls13/README.md) |
 | Fully homomorphic encryption | [Examples with Concrete](FHE_concrete/fhe_examples_concrete.ipynb) |
 
@@ -29,7 +29,7 @@ when studying the two signature standards. The first distinction is what
 each algorithm produces. ML-KEM lets two parties establish a shared secret.
 ML-DSA and SLH-DSA let a signer authenticate a message to a verifier.
 
-### [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final) · ML-DSA — next
+### [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final) · ML-DSA
 
 Start with the [ML-DSA lessons](ml-dsa/README.md). Sign a manifest with
 ML-DSA-44, verify it, and observe what happens when one byte changes.
@@ -48,7 +48,10 @@ hash, response, and hints. Account for its total size using the parameter set.
 
 ### [FIPS 205](https://csrc.nist.gov/pubs/fips/205/final) · SLH-DSA
 
-Use the same manifest to study how a stateless hash-based signature works.
+Start with [Lamport one-time signatures](slh-dsa/lamport.ipynb) to see how a
+hash function can authenticate a message. Continue with [Winternitz signatures](slh-dsa/winternitz.ipynb)
+to explore hash chains and checksums. Then study how SLH-DSA uses WOTS+
+and trees to build a stateless signature scheme.
 Draw the verification path for one parameter set.
 
 - Trace how the message digest selects the FORS indices, tree, and leaf.

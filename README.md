@@ -24,7 +24,7 @@ and check an implementation against published test vectors.
 
 ### [FIPS 203](https://csrc.nist.gov/pubs/fips/203/final) · ML-KEM
 
-Read the [two-page ML-KEM overview (PDF)](ml-kem/docs/ML-KEM-overview.pdf).
+Read the [six-page ML-KEM overview (PDF)](ml-kem/docs/ML-KEM-overview.pdf).
 The notebooks run independently with Python 3.9+. Lessons 4 and 7 also use OpenSSL 3.5+.
 
 0. [Foundations](ml-kem/00-foundations.ipynb)
@@ -41,7 +41,7 @@ for ML-KEM-512, ML-KEM-768, and ML-KEM-1024.
 
 ### [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final) · ML-DSA
 
-Read the [two-page ML-DSA overview (PDF)](ml-dsa/docs/ML-DSA-overview.pdf), then start
+Read the [six-page ML-DSA overview (PDF)](ml-dsa/docs/ML-DSA-overview.pdf), then start
 with the worked examples in lesson 0 or jump directly to key generation.
 The final lesson uses OpenSSL 3.5+ for signing and Python for independent verification.
 
@@ -56,7 +56,7 @@ The final lesson uses OpenSSL 3.5+ for signing and Python for independent verifi
 
 ### [FIPS 205](https://csrc.nist.gov/pubs/fips/205/final) · SLH-DSA
 
-Read the [two-page SLH-DSA overview (PDF)](slh-dsa/docs/SLH-DSA-overview.pdf).
+Read the [six-page SLH-DSA overview (PDF)](slh-dsa/docs/SLH-DSA-overview.pdf).
 
 Start with [Lamport one-time signatures](slh-dsa/lamport.ipynb) to see how a
 hash function can authenticate a message. Continue with [Winternitz signatures](slh-dsa/winternitz.ipynb)

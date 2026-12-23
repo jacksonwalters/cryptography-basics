@@ -41,7 +41,7 @@ for ML-KEM-512, ML-KEM-768, and ML-KEM-1024.
 
 ### [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final) · ML-DSA
 
-Read the [six-page ML-DSA overview (PDF)](ml-dsa/docs/ML-DSA-overview.pdf), then start
+Read the [eight-page ML-DSA walkthrough (PDF)](ml-dsa/docs/ML-DSA-overview.pdf), then start
 with the worked examples in lesson 0 or jump directly to key generation.
 The final lesson uses OpenSSL 3.5+ for signing and Python for independent verification.
 
